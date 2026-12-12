@@ -1,116 +1,195 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gece Yolcusu · Gizlilik Politikası</title>
-<meta name="description" content="Gece Yolcusu oyununun gizlilik politikası ve destek sayfası. Privacy policy and support for the Gece Yolcusu game.">
-<style>
-:root{--bg:#0f1a1f;--card:#16242b;--ink:#e9e4d6;--mute:#a9b0b4;--gold:#d9b25a;--line:#2a3a42}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:24px}
-.brand{font-family:Georgia,"Times New Roman",serif;color:var(--gold);letter-spacing:.12em;font-size:22px;text-transform:uppercase}
-.lang{display:flex;gap:6px}
-.lang button{background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
-.lang button[aria-pressed=true]{color:var(--gold);border-color:var(--gold)}
-h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:30px;margin:0 0 4px}
-h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;color:var(--gold);font-size:21px;margin:30px 0 8px}
-p,li{color:var(--ink)}
-.meta{color:var(--mute);font-size:14px;margin-bottom:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:18px 0}
-.card b{color:var(--gold)}
-a{color:var(--gold)}
-footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:var(--mute);font-size:13px}
-[data-l]{display:none}
-html[lang=tr] [data-l=tr],html[lang=en] [data-l=en]{display:block}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gece Yolcusu – Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="Gece Yolcusu gizlilik politikası ve KVKK aydınlatma metni. Oyun hiçbir veri toplamaz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>html,body{margin:0}[hidden]{display:none!important}</style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="brand">Gece Yolcusu</div>
-  <div class="lang" role="group" aria-label="Dil / Language">
-    <button type="button" data-set="tr">TR</button>
-    <button type="button" data-set="en">EN</button>
+<style>
+/* NRM gizlilik sayfasıyla aynı düzen: tek okuma sütunu, fiş kartı, önce TR sonra EN. */
+:root{
+  --bg:#F6F2EA; --surface:#FFFCF6; --ink:#25221D; --muted:#6F685D; --line:#E4DCCE;
+  --accent:#9A6B12; --accent-soft:#F3E6C8; --paper:#FFFEF8; --paper-ink:#2A2721; --ok:#2F6E46;
+  --f-display:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;
+  --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1A1815;--surface:#24211C;--ink:#F1ECE2;--muted:#A79F91;--line:#3A352D;--accent:#D9B25A;--accent-soft:#33291A;--paper:#ECE5D6;--paper-ink:#25221C;--ok:#2F6E46;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1A1815;--surface:#24211C;--ink:#F1ECE2;--muted:#A79F91;--line:#3A352D;--accent:#D9B25A;--accent-soft:#33291A;--paper:#ECE5D6;--paper-ink:#25221C;--ok:#2F6E46;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+main{max-width:680px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+.back{font:600 15px var(--f-body);color:var(--accent);background:none;border:0;padding:8px 0;cursor:pointer}
+.lang{display:flex;gap:6px}
+.lang a{font:600 13px var(--f-mono);color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:999px;border:1.5px solid var(--line)}
+.lang a:hover,.lang a:focus-visible{border-color:var(--accent);color:var(--accent)}
+.receipt{background:var(--paper);color:var(--paper-ink);font-family:var(--f-mono);font-size:13.5px;padding:20px 20px 18px;position:relative;margin-bottom:32px;filter:drop-shadow(0 4px 8px rgba(50,35,10,.1))}
+.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:conic-gradient(from -45deg at bottom,transparent 90deg,var(--paper) 0) 0 0/14px 100%}
+.receipt .b{font-weight:700;letter-spacing:.16em;text-align:center}
+.receipt hr{border:0;border-top:1.5px dashed #CFC7B8;margin:12px 0}
+.receipt .row{display:flex;justify-content:space-between;gap:12px}
+.receipt .row b{color:var(--ok)}
+h1{font:800 clamp(28px,6vw,36px)/1.1 var(--f-display);letter-spacing:-.01em;margin:0 0 6px;text-wrap:balance}
+h2{font:700 20px/1.25 var(--f-display);margin:30px 0 8px;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+p,li{max-width:65ch}
+ul{padding-left:20px}
+li{margin:4px 0}
+.lead{font-size:18px}
+.note{background:var(--accent-soft);border-radius:14px;padding:14px 16px;font-size:15px}
+.ph{background:var(--accent-soft);border-radius:4px;padding:0 4px;font-family:var(--f-mono);font-size:.9em}
+section+section{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+a{color:var(--accent)}
+</style>
+
+<main>
+  <div class="top">
+    <button class="back" id="back" hidden onclick="history.back()">‹ Geri / Back</button>
+    <nav class="lang" aria-label="Dil / Language"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
   </div>
-</header>
 
-<main data-l="tr">
-  <h1>Gizlilik Politikası</h1>
-  <div class="meta">Yürürlük tarihi: 12 Aralık 2026</div>
-  <div class="card"><b>Kısaca:</b> Gece Yolcusu hiçbir kişisel veri toplamaz, paylaşmaz ya da satmaz. Hesap açmanız gerekmez, reklam ve analitik yoktur, oyun internet bağlantısı olmadan çalışır.</div>
+  <div class="receipt" aria-label="Özet">
+    <div class="b">GECE YOLCUSU · VERİ FİŞİ</div>
+    <hr>
+    <div class="row"><span>İnternet bağlantısı</span><b>GEREKMEZ</b></div>
+    <div class="row"><span>Toplanan kişisel veri</span><b>YOK</b></div>
+    <div class="row"><span>Sunucuya gönderilen veri</span><b>YOK</b></div>
+    <div class="row"><span>Hesap / üyelik</span><b>YOK</b></div>
+    <div class="row"><span>Reklam / analiz / takip</span><b>YOK</b></div>
+    <div class="row"><span>Üçüncü taraflarla paylaşım</span><b>YOK</b></div>
+    <hr>
+    <div class="row"><span>Oyun ilerlemesinin durduğu yer</span><span>Senin telefonun</span></div>
+  </div>
 
-  <h2>1. Toplanan veriler</h2>
-  <p>Oyun sizden ad, e-posta, konum, kişiler, fotoğraf, cihaz kimliği ya da başka herhangi bir kişisel veri istemez ve toplamaz. Oyun geliştiricinin ya da üçüncü bir tarafın sunucusuna veri göndermez.</p>
+  <section id="tr" lang="tr">
+    <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+    <p class="meta">Gece Yolcusu · Yürürlük tarihi: 12 Aralık 2026</p>
 
-  <h2>2. Cihazınızda saklananlar</h2>
-  <p>Oyun ilerlemeniz (çözülen vakalar, bulunan ipuçları, dedektif seçimi, dil ve ses tercihi, oyun içi para ve eşyalar) yalnızca sizin cihazınızda, uygulamanın kendi depolama alanında tutulur. Bu bilgiler cihazınızdan çıkmaz. Uygulamayı silerseniz bu bilgiler de silinir. Ayarlar ekranındaki “İlerlemeyi sıfırla” ile istediğiniz zaman da silebilirsiniz.</p>
+    <p class="lead"><b>Gece Yolcusu, internet bağlantısı olmadan oynanan bir gizem oyunudur.</b> Senin hakkında hiçbir kişisel veri toplamaz, saklamaz, işlemez ya da kimseyle paylaşmaz. Oyundaki ilerlemen yalnızca kendi telefonunda kalır.</p>
 
-  <h2>3. Uygulama içi satın alma</h2>
-  <p>Vaka paketi satın alımları tamamen Apple’ın App Store sistemi üzerinden yapılır. Ödeme ve kart bilgileriniz Apple tarafından işlenir; geliştirici bu bilgileri görmez ve saklamaz. Satın alımlarınızı geri yüklemek için “Satın Alımları Geri Yükle” düğmesini kullanabilirsiniz. Apple’ın bu konudaki uygulamaları için <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Gizlilik Politikası</a>’na bakabilirsiniz.</p>
+    <h2>1. Veri sorumlusu</h2>
+    <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun (KVKK) 10. maddesi kapsamında bilgilendirme amacıyla hazırlanmıştır.</p>
+    <p>Uygulamanın geliştiricisi: Esra Tahtalı<br>
+    Adres: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye<br>
+    İletişim: massalverse@gmail.com</p>
+    <p>Gece Yolcusu hiçbir kişisel veriyi kendi sunucularına ya da başka bir yere aktarmadığı için geliştirici, oyundaki bilgilerine erişemez ve bu bilgiler bakımından bir veri işleme faaliyeti yürütmez.</p>
 
-  <h2>4. Reklam, izleme ve üçüncü taraflar</h2>
-  <p>Oyunda reklam, analitik, çökme raporlama aracı ya da üçüncü taraf takip yazılımı (SDK) yoktur. Sizi başka uygulama ve web sitelerinde izlemeyiz. Bu nedenle uygulama izleme izni (App Tracking Transparency) istenmez.</p>
+    <h2>2. Oyun ilerlemen nerede durur?</h2>
+    <p>Çözdüğün vakalar, bulduğun ipuçları, defterin, dedektif seçimin, dil ve ses tercihin, oyun içi paran ve odandaki eşyalar yalnızca telefonunun içindeki uygulama depolama alanında saklanır. Bu bilgiler:</p>
+    <ul>
+      <li>internet üzerinden hiçbir yere gönderilmez,</li>
+      <li>geliştiriciye ya da üçüncü kişilere ulaşmaz,</li>
+      <li>hiçbir hesapla ilişkilendirilmez, çünkü oyunda hesap yoktur.</li>
+    </ul>
+    <p>iPhone’da iCloud yedeklemesi açıksa, oyun verileri telefonun iCloud’a aldığı cihaz yedeğine dahil olabilir. Bu yedek Apple ile senin aranda kalır; geliştiriciye ulaşmaz.</p>
 
-  <h2>5. Çocuklar</h2>
-  <p>Oyun hiçbir yaş grubundan kişisel veri toplamadığı için çocuklardan da veri toplamaz.</p>
+    <h2>3. Toplamadığımız şeyler</h2>
+    <ul>
+      <li>Ad, e-posta, telefon numarası ya da başka bir kimlik bilgisi</li>
+      <li>Konum bilgisi</li>
+      <li>Rehber, fotoğraf, kamera ya da mikrofon verisi</li>
+      <li>Cihaz kimliği, reklam kimliği ya da IP adresi</li>
+      <li>Kullanım istatistikleri, çökme raporları ya da analiz verisi</li>
+    </ul>
+    <p>Oyunda reklam, analiz aracı, takip kodu ya da üçüncü taraf yazılım geliştirme kiti (SDK) bulunmaz. Fontlar ve sesler dahil tüm dosyalar uygulamanın içindedir; oyun çalışırken internete bağlanmaz. Bu nedenle uygulama izleme izni (App Tracking Transparency) istenmez.</p>
 
-  <h2>6. Kurgu notu</h2>
-  <p>Oyundaki vakalar, kişiler ve yerler kurgudur. İstihare ve rüya tabirleri hikâyenin bir parçasıdır; dini bir uygulamanın ya da gerçek bir yorumun yerine geçmez.</p>
+    <h2>4. Oyundaki telefonlar ve laptoplar</h2>
+    <p>Oyunda şüphelilerin telefonlarını ve laptoplarını kurcalarsın. Bunlar tamamen oyunun içindeki kurgusal ekranlardır. Oyun senin gerçek telefonundaki mesajlara, fotoğraflara, rehbere, e-postalara ya da başka hiçbir uygulamaya erişmez ve bunlar için izin istemez.</p>
 
-  <h2>7. Değişiklikler</h2>
-  <p>Bu politika değişirse güncel hâli bu sayfada, yeni yürürlük tarihiyle yayımlanır. Oyuna veri toplayan bir özellik eklenirse bu sayfa ve App Store gizlilik bilgileri önceden güncellenir.</p>
+    <h2>5. Satın alma</h2>
+    <p>İlk vaka ücretsizdir. Diğer vakalar App Store üzerinden tek seferlik ücretle satın alınan bir paketle açılır. Ödeme işlemini Apple yürütür; kart bilgilerin geliştiriciye ulaşmaz. Satın aldığın paketi başka bir cihazda ya da uygulamayı yeniden yükledikten sonra Ayarlar → Satın Alımları Geri Yükle ile geri alabilirsin. Apple, satış raporlarında geliştiriciyle ülke gibi sınırlı bilgiler paylaşabilir. Bu bilgiler yalnızca muhasebe ve yasal yükümlülükler için kullanılır, pazarlama amacıyla kullanılmaz. Bu süreçte <a href="https://www.apple.com/legal/privacy/">Apple’ın kendi gizlilik politikası</a> geçerlidir.</p>
 
-  <h2>8. Destek ve iletişim</h2>
-  <p>Sorularınız, hata bildirimleri ve satın alma sorunları için <a href="https://github.com/esratht/isragizlilik/issues" rel="noopener">destek sayfasından</a> bize yazabilirsiniz.</p>
+    <h2>6. Verilerini silmek</h2>
+    <p>Tüm verilerin senin kontrolündedir:</p>
+    <ul>
+      <li>Oyunda Ayarlar → İlerlemeyi sıfırla seçeneğiyle her şeyi kalıcı olarak silebilirsin.</li>
+      <li>Uygulamayı telefonundan kaldırdığında tüm veriler de silinir.</li>
+    </ul>
+    <p>Geliştiricinin elinde senin verilerinin bir kopyası olmadığı için silinen veriler geri getirilemez. Satın aldığın paket ise Apple hesabına bağlıdır; Satın Alımları Geri Yükle ile her zaman geri gelir.</p>
+
+    <h2>7. KVKK kapsamındaki hakların</h2>
+    <p>KVKK’nın 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, düzeltilmesini ya da silinmesini isteme, itiraz etme ve zarara uğraman hâlinde zararın giderilmesini talep etme haklarına sahipsin.</p>
+    <p>Gece Yolcusu kişisel veri işlemediği için bu sorulara cevabımız: verilerin işlenmemekte ve kimseye aktarılmamaktadır. Yine de her türlü soru ve başvurun için <a href="mailto:massalverse@gmail.com">massalverse@gmail.com</a> adresine yazabilirsin. Başvurular en geç 30 gün içinde ücretsiz olarak cevaplanır.</p>
+
+    <h2>8. Yurt dışına aktarım</h2>
+    <p>Geliştirici tarafından yurt içine ya da yurt dışına herhangi bir kişisel veri aktarımı yapılmaz.</p>
+
+    <h2>Oyun hakkında</h2>
+    <p><b>Oyundaki her şey kurgudur.</b> Vakalar, kişiler, yerler ve olaylar hayal ürünüdür; gerçek kişi ve olaylarla bir bağlantısı yoktur. İstihare ve rüya tabirleri hikâyenin bir parçasıdır; dini bir uygulamanın ya da gerçek bir rüya yorumunun yerine geçmez ve bir yönlendirme içermez.</p>
+
+    <h2>9. Çocuklar</h2>
+    <p>Gece Yolcusu, App Store’da belirtilen yaş sınırına uygun oyuncular için tasarlanmıştır. Oyun hiç kimseden, çocuklar dahil, kişisel veri toplamaz.</p>
+
+    <h2>10. Değişiklikler</h2>
+    <p>Oyun ileride veri toplayan bir özellik kazanırsa, bu metin özellik yayınlanmadan önce güncellenir ve oyunun içinde açıkça bildirilir. Güncel metin her zaman bu sayfada yer alır.</p>
+  </section>
+
+  <section id="en" lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="meta">Gece Yolcusu · Effective date: December 12, 2026</p>
+
+    <p class="lead"><b>Gece Yolcusu is a mystery game that is played without an internet connection.</b> It does not collect, store, process or share any personal data about you. Your game progress stays on your own phone.</p>
+
+    <h2>1. Who we are</h2>
+    <p>Developer: Esra Tahtalı<br>
+    Address: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye<br>
+    Contact: massalverse@gmail.com</p>
+    <p>This notice is also provided under Turkish Personal Data Protection Law No. 6698 (KVKK). Because Gece Yolcusu sends no data to us or anyone else, the developer cannot access your game information.</p>
+
+    <h2>2. Where your progress is stored</h2>
+    <p>Solved cases, clues found, your notebook, detective choice, language and sound settings, in-game money and the items in your room are stored only in the app’s storage on your phone. They are never sent over the internet, never reach the developer or third parties, and are not linked to any account (the game has no accounts).</p>
+    <p>On iPhone, if iCloud Backup is on, game data may be included in your device backup. That backup stays between you and Apple and never reaches the developer.</p>
+
+    <h2>3. What we do not collect</h2>
+    <ul>
+      <li>Name, email, phone number or any other identifier</li>
+      <li>Location</li>
+      <li>Contacts, photos, camera or microphone data</li>
+      <li>Device ID, advertising ID or IP address</li>
+      <li>Usage statistics, crash reports or analytics</li>
+    </ul>
+    <p>The game contains no ads, analytics, trackers or third-party SDKs. All files, including fonts and sounds, are bundled in the app; it does not connect to the internet while running. For this reason the game does not ask for App Tracking Transparency permission.</p>
+
+    <h2>4. The phones and laptops in the game</h2>
+    <p>In the game you search the suspects’ phones and laptops. These are entirely fictional screens inside the game. The game never accesses the messages, photos, contacts, emails or any other app on your real phone, and never asks permission for them.</p>
+
+    <h2>5. Purchase</h2>
+    <p>The first case is free. The other cases are unlocked with a bundle bought once on the App Store. Payment is handled by Apple, and your card details never reach the developer. You can get your bundle back on another device or after reinstalling with Settings → Restore Purchases. Apple may share limited information such as country in sales reports; this is used only for accounting and legal obligations, never for marketing. <a href="https://www.apple.com/legal/privacy/">Apple’s own privacy policy</a> applies to the purchase.</p>
+
+    <h2>6. Deleting your data</h2>
+    <ul>
+      <li>Use Settings → Reset progress in the game to permanently erase everything.</li>
+      <li>Uninstalling the app also deletes all of its data.</li>
+    </ul>
+    <p>The developer holds no copy of your data, so deleted data cannot be recovered. Your purchased bundle is tied to your Apple account and always comes back with Restore Purchases.</p>
+
+    <h2>7. Your rights</h2>
+    <p>Under KVKK Article 11 and similar laws such as the GDPR, you have the right to ask whether your personal data is processed, to request access, correction or deletion, and to object. Since Gece Yolcusu processes no personal data, our answer is: your data is not processed or shared. You can still contact us at <a href="mailto:massalverse@gmail.com">massalverse@gmail.com</a>; we reply free of charge within 30 days.</p>
+
+    <h2>8. International transfers</h2>
+    <p>The developer does not transfer any personal data within or outside Turkey.</p>
+
+    <h2>About the game</h2>
+    <p><b>Everything in the game is fiction.</b> The cases, characters, places and events are imaginary and have no connection to real people or events. Istikhara and dream interpretations are part of the story; they are not a substitute for a religious practice or a real dream interpretation, and they are not guidance.</p>
+
+    <h2>9. Children</h2>
+    <p>Gece Yolcusu is designed for players within the age rating shown on the App Store. The game collects no personal data from anyone, including children.</p>
+
+    <h2>10. Changes</h2>
+    <p>If a future version adds any feature that collects data, this policy will be updated before that feature ships and the change will be clearly shown in the game. The current version is always on this page.</p>
+  </section>
 </main>
 
-<main data-l="en">
-  <h1>Privacy Policy</h1>
-  <div class="meta">Effective date: December 12, 2026</div>
-  <div class="card"><b>In short:</b> Gece Yolcusu does not collect, share or sell any personal data. No account is needed, there are no ads or analytics, and the game works without an internet connection.</div>
-
-  <h2>1. Data we collect</h2>
-  <p>The game does not ask for or collect your name, email, location, contacts, photos, device identifiers or any other personal data. The game sends no data to the developer’s servers or to any third party.</p>
-
-  <h2>2. What is stored on your device</h2>
-  <p>Your game progress (solved cases, clues found, detective choice, language and sound settings, in-game money and items) is kept only on your device, in the app’s own storage. It never leaves your device. Deleting the app deletes it, and you can also erase it at any time with “Reset progress” in Settings.</p>
-
-  <h2>3. In-app purchases</h2>
-  <p>Case bundle purchases are handled entirely by Apple’s App Store. Your payment and card details are processed by Apple; the developer never sees or stores them. Use “Restore Purchases” to restore what you bought. See the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a> for how Apple handles this.</p>
-
-  <h2>4. Ads, tracking and third parties</h2>
-  <p>The game contains no ads, analytics, crash reporting or third-party tracking SDKs. We do not track you across other apps or websites, so the game does not ask for App Tracking Transparency permission.</p>
-
-  <h2>5. Children</h2>
-  <p>Because the game collects no personal data from anyone, it collects none from children.</p>
-
-  <h2>6. A note on fiction</h2>
-  <p>The cases, characters and places in the game are fictional. Istikhara and dream interpretations are part of the story; they are not a substitute for a religious practice or a real interpretation.</p>
-
-  <h2>7. Changes</h2>
-  <p>If this policy changes, the current version will be published on this page with a new effective date. If a feature that collects data is ever added, this page and the App Store privacy details will be updated first.</p>
-
-  <h2>8. Support and contact</h2>
-  <p>For questions, bug reports and purchase problems, write to us on the <a href="https://github.com/esratht/isragizlilik/issues" rel="noopener">support page</a>.</p>
-</main>
-
-<footer>© 2026 Gece Yolcusu</footer>
-</div>
 <script>
-(function(){
-  var saved=null; try{saved=localStorage.getItem('gy.lang')}catch(e){}
-  var q=new URLSearchParams(location.search).get('lang');
-  var lang=q||saved||((navigator.language||'tr').toLowerCase().indexOf('tr')===0?'tr':'en');
-  function set(l){ if(l!=='tr'&&l!=='en') l='en'; document.documentElement.lang=l;
-    document.title=l==='tr'?'Gece Yolcusu · Gizlilik Politikası':'Gece Yolcusu · Privacy Policy';
-    document.querySelectorAll('[data-set]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
-    try{localStorage.setItem('gy.lang',l)}catch(e){} }
-  document.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set)})});
-  set(lang);
-})();
+  // Uygulamanın içinden açıldıysa geri düğmesini göster.
+  if (window.Capacitor || document.referrer) document.getElementById("back").hidden = false;
+  if (!location.hash && /^en/i.test(navigator.language || "") ) location.hash = "en";
 </script>
+
 </body>
 </html>

@@ -4,6 +4,7 @@ Gece Yolcusu iOS oyununun gizlilik politikası ve destek sayfası (TR/EN). GitHu
 
 https://esratht.github.io/isragizlilik/
 
-- Dil, ziyaretçinin tarayıcı diline göre seçilir; `?lang=tr` veya `?lang=en` ile zorlanabilir.
-- Destek/iletişim: bu reponun Issues sayfası.
+- Önce Türkçe, sonra İngilizce metin; tarayıcı dili İngilizce ise `#en` bölümüne gider.
+- İletişim: massalverse@gmail.com
+- Düz metin sürümleri: `gizlilik-politikasi-TR.txt`, `privacy-policy-EN.txt` (App Store Connect için).
 - App Store gizlilik etiketi: **Data Not Collected**.

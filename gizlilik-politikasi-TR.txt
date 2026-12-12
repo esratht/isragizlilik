@@ -1,0 +1,83 @@
+GİZLİLİK POLİTİKASI VE KVKK AYDINLATMA METNİ
+
+Gece Yolcusu · Yürürlük tarihi: 12 Aralık 2026
+
+Gece Yolcusu, internet bağlantısı olmadan oynanan bir gizem oyunudur. Senin hakkında hiçbir kişisel veri toplamaz, saklamaz, işlemez ya da kimseyle paylaşmaz. Oyundaki ilerlemen yalnızca kendi telefonunda kalır.
+
+1. Veri sorumlusu
+
+Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun (KVKK) 10. maddesi kapsamında bilgilendirme amacıyla hazırlanmıştır.
+
+Uygulamanın geliştiricisi: Esra Tahtalı
+
+Adres: Mersinli Ahmet Cad. No: 21, Akdeniz / Mersin, Türkiye
+
+İletişim: massalverse@gmail.com
+
+Gece Yolcusu hiçbir kişisel veriyi kendi sunucularına ya da başka bir yere aktarmadığı için geliştirici, oyundaki bilgilerine erişemez ve bu bilgiler bakımından bir veri işleme faaliyeti yürütmez.
+
+2. Oyun ilerlemen nerede durur?
+
+Çözdüğün vakalar, bulduğun ipuçları, defterin, dedektif seçimin, dil ve ses tercihin, oyun içi paran ve odandaki eşyalar yalnızca telefonunun içindeki uygulama depolama alanında saklanır. Bu bilgiler:
+
+• internet üzerinden hiçbir yere gönderilmez,
+
+• geliştiriciye ya da üçüncü kişilere ulaşmaz,
+
+• hiçbir hesapla ilişkilendirilmez, çünkü oyunda hesap yoktur.
+
+iPhone’da iCloud yedeklemesi açıksa, oyun verileri telefonun iCloud’a aldığı cihaz yedeğine dahil olabilir. Bu yedek Apple ile senin aranda kalır; geliştiriciye ulaşmaz.
+
+3. Toplamadığımız şeyler
+
+• Ad, e-posta, telefon numarası ya da başka bir kimlik bilgisi
+
+• Konum bilgisi
+
+• Rehber, fotoğraf, kamera ya da mikrofon verisi
+
+• Cihaz kimliği, reklam kimliği ya da IP adresi
+
+• Kullanım istatistikleri, çökme raporları ya da analiz verisi
+
+Oyunda reklam, analiz aracı, takip kodu ya da üçüncü taraf yazılım geliştirme kiti (SDK) bulunmaz. Fontlar ve sesler dahil tüm dosyalar uygulamanın içindedir; oyun çalışırken internete bağlanmaz. Bu nedenle uygulama izleme izni (App Tracking Transparency) istenmez.
+
+4. Oyundaki telefonlar ve laptoplar
+
+Oyunda şüphelilerin telefonlarını ve laptoplarını kurcalarsın. Bunlar tamamen oyunun içindeki kurgusal ekranlardır. Oyun senin gerçek telefonundaki mesajlara, fotoğraflara, rehbere, e-postalara ya da başka hiçbir uygulamaya erişmez ve bunlar için izin istemez.
+
+5. Satın alma
+
+İlk vaka ücretsizdir. Diğer vakalar App Store üzerinden tek seferlik ücretle satın alınan bir paketle açılır. Ödeme işlemini Apple yürütür; kart bilgilerin geliştiriciye ulaşmaz. Satın aldığın paketi başka bir cihazda ya da uygulamayı yeniden yükledikten sonra Ayarlar → Satın Alımları Geri Yükle ile geri alabilirsin. Apple, satış raporlarında geliştiriciyle ülke gibi sınırlı bilgiler paylaşabilir. Bu bilgiler yalnızca muhasebe ve yasal yükümlülükler için kullanılır, pazarlama amacıyla kullanılmaz. Bu süreçte Apple’ın kendi gizlilik politikası geçerlidir.
+
+6. Verilerini silmek
+
+Tüm verilerin senin kontrolündedir:
+
+• Oyunda Ayarlar → İlerlemeyi sıfırla seçeneğiyle her şeyi kalıcı olarak silebilirsin.
+
+• Uygulamayı telefonundan kaldırdığında tüm veriler de silinir.
+
+Geliştiricinin elinde senin verilerinin bir kopyası olmadığı için silinen veriler geri getirilemez. Satın aldığın paket ise Apple hesabına bağlıdır; Satın Alımları Geri Yükle ile her zaman geri gelir.
+
+7. KVKK kapsamındaki hakların
+
+KVKK’nın 11. maddesi uyarınca; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını öğrenme, aktarıldığı kişileri bilme, düzeltilmesini ya da silinmesini isteme, itiraz etme ve zarara uğraman hâlinde zararın giderilmesini talep etme haklarına sahipsin.
+
+Gece Yolcusu kişisel veri işlemediği için bu sorulara cevabımız: verilerin işlenmemekte ve kimseye aktarılmamaktadır. Yine de her türlü soru ve başvurun için massalverse@gmail.com adresine yazabilirsin. Başvurular en geç 30 gün içinde ücretsiz olarak cevaplanır.
+
+8. Yurt dışına aktarım
+
+Geliştirici tarafından yurt içine ya da yurt dışına herhangi bir kişisel veri aktarımı yapılmaz.
+
+Oyun hakkında
+
+Oyundaki her şey kurgudur. Vakalar, kişiler, yerler ve olaylar hayal ürünüdür; gerçek kişi ve olaylarla bir bağlantısı yoktur. İstihare ve rüya tabirleri hikâyenin bir parçasıdır; dini bir uygulamanın ya da gerçek bir rüya yorumunun yerine geçmez ve bir yönlendirme içermez.
+
+9. Çocuklar
+
+Gece Yolcusu, App Store’da belirtilen yaş sınırına uygun oyuncular için tasarlanmıştır. Oyun hiç kimseden, çocuklar dahil, kişisel veri toplamaz.
+
+10. Değişiklikler
+
+Oyun ileride veri toplayan bir özellik kazanırsa, bu metin özellik yayınlanmadan önce güncellenir ve oyunun içinde açıkça bildirilir. Güncel metin her zaman bu sayfada yer alır.
